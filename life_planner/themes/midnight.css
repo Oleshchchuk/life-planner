@@ -1,0 +1,62 @@
+/* Midnight: a replaceable visual shell; no state or business rules. */
+@define-color bg #151620;
+@define-color panel #202230;
+@define-color input #1b1d29;
+@define-color line #343746;
+@define-color ink #f0eff8;
+@define-color muted #a6a6bc;
+@define-color mint #a4e9ce;
+@define-color lavender #c4b1f0;
+window, dialog { background: @bg; color: @ink; font-family: 'DejaVu Sans', sans-serif; font-size: 13px; }
+headerbar { background: #20212d; border-bottom: 1px solid @line; box-shadow: none; padding: 8px 10px; }
+headerbar .title { font-family: 'DejaVu Sans Mono', monospace; font-size: 12px; font-weight: bold; letter-spacing: 1px; color: @lavender; }
+headerbar .subtitle { color: @muted; font-size: 10px; }
+button { background: @panel; color: @ink; border: 1px solid @line; border-radius: 2px; box-shadow: none; text-shadow: none; padding: 7px 10px; min-height: 20px; }
+button:hover { background: #303344; border-color: #77728e; }
+button:active, button:checked { background: #3c3a52; }
+button:focus, entry:focus { border-color: @lavender; outline-color: @lavender; }
+button.accent { background: @mint; color: #172c25; border-color: @mint; font-weight: bold; }
+button.accent:hover { background: #c4f9e5; }
+.mode-bar { padding: 8px 10px; background: #191b26; border-bottom: 1px solid @line; }
+.mode-button { font-family: 'DejaVu Sans Mono', monospace; font-size: 10px; min-height: 15px; padding: 4px 10px; border-color: transparent; background: transparent; color: @muted; }
+.mode-button.selected { color: @lavender; border-color: #5a4d79; background: #302a44; }
+.local-status { font-family: 'DejaVu Sans Mono', monospace; font-size: 9px; color: @mint; }
+.main-content { padding: 20px; }
+.headline { font-size: 27px; font-weight: bold; color: @ink; }
+.eyebrow { font-family: 'DejaVu Sans Mono', monospace; font-size: 10px; font-weight: bold; letter-spacing: 1px; color: @muted; }
+.muted { color: @muted; font-size: 12px; }
+.muted-small { color: @muted; font-size: 10px; }
+.meter-card { background: @panel; border: 1px solid @line; border-radius: 2px; padding: 14px; }
+.metric { font-family: 'DejaVu Sans Mono', monospace; font-size: 25px; color: @mint; font-weight: bold; }
+.metric-water { font-family: 'DejaVu Sans Mono', monospace; font-size: 15px; color: @lavender; font-weight: bold; min-height: 30px; }
+progressbar trough { background: #10121b; border: none; border-radius: 1px; min-height: 6px; }
+progressbar progress { background: @mint; border: none; border-radius: 1px; min-height: 6px; }
+.water-progress progress { background: @lavender; }
+.small-button { font-size: 10px; padding: 3px 8px; min-height: 18px; }
+.view-button { border-color: transparent; color: @muted; background: transparent; font-size: 11px; padding: 6px 8px; }
+.view-button.selected { background: #383249; color: #e4d9ff; border-color: #514564; }
+flowboxchild { padding: 0; }
+entry, textview, textview text, spinbutton { background: @input; color: @ink; border-radius: 2px; border-color: @line; caret-color: @mint; padding: 8px; }
+entry selection, textview text selection { background: #5c5276; }
+combobox button { font-size: 11px; padding: 4px 8px; }
+menu, menuitem { background: @panel; color: @ink; }
+menuitem:hover { background: #403751; }
+.task-row { background: @panel; border: 1px solid @line; border-radius: 2px; padding: 12px 10px; }
+.task-title { font-size: 13px; color: @ink; }
+.task-meta { font-size: 10px; color: @muted; }
+.task-done .task-title { color: @muted; text-decoration: line-through; }
+.overdue { font-size: 10px; color: #f0b594; }
+.icon-button { padding: 0 5px; min-width: 16px; min-height: 19px; font-size: 13px; color: @muted; background: transparent; border-color: transparent; }
+.icon-button:hover { color: @ink; background: #343448; }
+checkbutton check { background: #171925; border: 1px solid #707184; border-radius: 2px; min-width: 17px; min-height: 17px; color: #182c25; }
+checkbutton check:checked { background: @mint; border-color: @mint; }
+.empty-state { padding: 24px 8px; }
+.empty-symbol { color: @lavender; font-size: 38px; }
+.empty-title { font-size: 15px; font-weight: bold; color: @ink; }
+.brand-footer { font-family: 'DejaVu Sans Mono', monospace; font-size: 8px; color: #858399; }
+.field-label { font-size: 11px; color: @muted; }
+.error { color: #ffb2a5; }
+infobar { background: #512d3a; color: #ffe0dc; }
+separator { background: @line; min-height: 1px; }
+scrollbar { background: transparent; }
+scrollbar slider { background: #4c4c63; border-radius: 2px; min-width: 5px; }

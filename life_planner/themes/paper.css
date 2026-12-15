@@ -1,0 +1,27 @@
+/* Paper: the same planner with a warm, low-noise daytime palette. */
+@import url('midnight.css');
+@define-color bg #f6f3ed;
+@define-color panel #fffdf9;
+@define-color input #ffffff;
+@define-color line #dcd8ce;
+@define-color ink #303431;
+@define-color muted #787b72;
+@define-color mint #37745b;
+@define-color lavender #80629c;
+headerbar { background: #eeebe3; }
+.mode-bar { background: #eeebe3; }
+button:hover { background: #e6e3dc; border-color: #b6b0c0; }
+button:active, button:checked { background: #e4ddeb; }
+button.accent { background: #37745b; color: #ffffff; }
+button.accent:hover { background: #285d46; }
+.mode-button.selected { color: #694d88; border-color: #cfc0dd; background: #eae1f2; }
+.view-button.selected { background: #eae1f2; color: #694d88; border-color: #d3c4df; }
+progressbar trough { background: #e7e4dc; }
+entry selection, textview text selection { background: #d9cbe7; color: #303431; }
+menuitem:hover { background: #eae1f2; }
+.icon-button:hover { color: #303431; background: #eae5df; }
+checkbutton check { background: #ffffff; border-color: #adae9e; color: #ffffff; }
+.overdue { color: #a15f31; }
+.error { color: #ad3842; }
+infobar { background: #f4dadd; color: #7e2734; }
+scrollbar slider { background: #bab6c0; }

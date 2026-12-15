@@ -1,0 +1,45 @@
+Generator: built-in imagegen
+Reference: studio-rack.png
+
+Use case: ui-mockup. Create ONE large, exceptionally high-resolution landscape concept sheet, approximately 3840 x 2560, showing FIVE distinct readable application surfaces for Life Planner. Use the attached Studio Rack image as the visual style reference. This is a redesign and expansion of that concept.
+USER CHANGES ARE MANDATORY: remove ALL equalizers, ALL audio frequency bars, ALL waveforms and ALL decorative bar charts, including small ones next to tasks, headings, and logos. Remove the empty hardware compartments that existed only to house equalizers; reclaim that space. Replace amber/yellow illuminated accents with deep crimson, raspberry red and warm coral red. Keep near-black graphite metal casing, thin brushed metallic bevels, inset dark displays, precise faceplate seams, restrained screws at outer corners, tactile controls, off-white highly readable text. The character is premium modern retro audio equipment used as a desktop productivity tool. Tasteful hardware-inspired depth, not excessive glowing sci-fi. Do not recolor all text red; red is for selected tabs, primary controls and tiny accent details. Water remains pale cool blue in a glass reservoir to stay readable and recognizable, the overall scheme is black and red. NO yellow, amber or gold accents. No equalizer motifs anywhere, even in the logo. Logo is a tiny geometric red square mark.
+
+COMPOSITION:
+A polished design presentation on a charcoal background. Small editorial title at top: "STUDIO RACK / CRIMSON" and subtitle "LIFE PLANNER". Then exactly five separated labeled views, unobstructed, no overlaps:
+TOP ROW: 01 MINI on the left, 02 MEDIUM in the middle, 03 FULL on the right. Full is visibly wider than Medium; Mini is the smallest. Allocate more space to Full.
+BOTTOM ROW: 04 МЕНЮ МОДУЛЕЙ on the left, 05 НОВОЕ ДЕЛО on the right. Bottom surfaces should be generously sized so every label is readable. Use the available image area efficiently, minimal empty margins, align panel captions on a grid. Straight-on front elevations, no perspective or physical monitor scene. All five surfaces must appear complete and sufficiently large, no cropping or concealed controls. Render the Cyrillic clearly and accurately. No marketing prose.
+
+01 MINI:
+Compact low desktop instrument, approx 340x240 logical px. Header "LIFE / LP", tiny selectors "Mini", "Medium", "Full", Mini selected red, settings icon, hide control.
+Primary inset module label "ОРИЕНТИР" with exact phrase "Меньше играй в комп." in large legible off-white text. Narrow water reservoir on the right, filled 62.5 percent, label "1 250 / 2 000 мл", "+250 мл" red button. Quiet footer "Готово 2 из 5". No task list in Mini. No fake equalizer below. Compact and finished.
+
+02 MEDIUM:
+Tall narrow desktop planner approx 430x600 logical px. Same header, Medium selected red. Compact date "24 НОЯБРЯ", title "Твой день", one red square plus button.
+Tabs "Сегодня", "Завтра", "Неделя", selected Today red.
+Five clean task rows, checkbox left: "Наметить главное" checked, "Разобрать заметки" checked, "Закончить важное" unchecked, "Выйти на прогулку" unchecked, "Освободить стол" unchecked. Completed text subdued with subtle strikethrough. No per-row bars. No quick-add text input under the list.
+Compact water module below with inset glass reservoir, same 1250/2000 state, one "+250 мл" button, quiet "Отменить" action. No personal phrase in Medium by default.
+
+03 FULL:
+A wider landscape application window, approx 1000x620 logical px, same coherent hardware UI. Full selected red.
+Real multi-column composition, NOT a stretched vertical list. Left navigation "Сегодня", "Завтра", "Неделя", separator, "Все дела", "Покупки", "Готово", small section "ПРОЕКТЫ", entries "Работа", "Дом".
+Central main area title "Твой день", one red plus action, same five task rows with good spacing and bounded line width.
+Right sidebar with water reservoir module, same 1250/2000 state and "+250 мл" button; below a compact module "БЛИЖАЙШЕЕ" with "18:00 · Прогулка". This is demo content. No personal phrase in Full by default. No extra invented graphs. Good use of width, restrained empty space.
+
+04 МЕНЮ МОДУЛЕЙ:
+An expanded settings / modules panel in the identical Studio Rack red style. Title "Настройки", small tab strip "Вид", "Модули", "Данные" with "Модули" active red.
+A precise legible configuration matrix: columns "Модуль", "Mini", "Medium", "Full".
+Rows "Ориентир": checked in Mini only; "Вода": checked in all three; "Дела": checked in all three; "Напоминания": checked in all three.
+Use simple small square checkboxes, checked red. One short helper line "У каждого режима — свой набор модулей". Bottom action "Готово".
+This is the module menu the user requested, not a decorative HUD.
+
+05 НОВОЕ ДЕЛО:
+A real task creation MODAL dialog, framed in the same graphite metal and red accents. Title "Новое дело", close icon.
+Label "Название", a wide input with sample text "Разобрать рабочие заметки".
+Label "Дата", choices "Без даты", "Сегодня", "Завтра", calendar icon, "Без даты" selected.
+Label "Проект", dropdown "Работа"; beside it label "Тип", dropdown "Задача".
+Collapsed row "Подробнее" with disclosure chevron for optional reminder, priority and notes.
+Bottom buttons "Отмена" neutral, "Добавить" red primary.
+Show clear input affordances, excellent form spacing and label hierarchy. No second duplicate task entry field anywhere in other screens.
+
+QUALITY AND CONSTRAINTS:
+One professional design system across all five views, consistent bevels, typography, red accent and controls. Crisp UI text and borders, plausible desktop-scale visual hierarchy. Keep aesthetic faithful to the reference image while removing its equalizers and modernizing spacing. Useful modules only. No water falsely shown full when the number is 1250/2000. Avoid giant decorative background logos, excessive LEDs, illegible annotations, artificial charts, progress bars beside every task, extraneous fake metrics, duplicate creation mechanisms. This is a beautiful, coherent visual design concept, not a screenshot of code.

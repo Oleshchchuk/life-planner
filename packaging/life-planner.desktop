@@ -1,0 +1,21 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Life Planner
+Name[ru]=Life Planner — планировщик
+Comment=Local tasks, reminders and water tracker
+Comment[ru]=Локальные задачи, напоминания и счётчик воды
+Exec=life-planner
+Icon=io.github.Oleshchchuk.LifePlanner
+Terminal=false
+Categories=Office;GTK;
+Keywords=tasks;todo;planner;water;задачи;планировщик;
+StartupNotify=true
+StartupWMClass=io.github.Oleshchchuk.LifePlanner
+DBusActivatable=false
+Actions=Hidden;
+
+[Desktop Action Hidden]
+Name=Run hidden
+Name[ru]=Запустить скрытым
+Exec=life-planner --hidden
